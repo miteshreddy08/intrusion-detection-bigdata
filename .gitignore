@@ -44,3 +44,9 @@ checkpoints/
 
 # Docker cache
 *.tar
+
+# Installers / large binaries
+*.pkg
+*.msi
+*.dmg
+*.exe
