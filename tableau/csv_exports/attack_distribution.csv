@@ -1,0 +1,15 @@
+attack_cat,count
+Exploits,44525
+Analysis,2677
+Reconnaissance,1759
+DoS,16353
+Worms,174
+ Fuzzers,5051
+Shellcode,223
+,2218764
+Backdoors,534
+Generic,215481
+ Shellcode ,1288
+ Fuzzers ,19195
+ Reconnaissance ,12228
+Backdoor,1795
